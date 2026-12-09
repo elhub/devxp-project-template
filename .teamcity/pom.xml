@@ -13,25 +13,11 @@
     </parent>
 
     <properties>
-        <devxp-build-configuration.version>2.16.7</devxp-build-configuration.version>
+        <devxp-build-configuration.version>2.16.15</devxp-build-configuration.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
     <repositories>
-        <repository>
-            <id>artifactory</id>
-            <url>https://jfrog.elhub.cloud:443/artifactory/elhub-mvn/</url>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-        </repository>
-        <repository>
-            <id>jetbrains-all</id>
-            <url>https://download.jetbrains.com/teamcity-repository</url>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-        </repository>
         <repository>
             <id>teamcity-server</id>
             <url>https://teamcity.elhub.cloud/app/dsl-plugins-repository</url>
@@ -39,8 +25,14 @@
                 <enabled>true</enabled>
             </snapshots>
         </repository>
+        <repository>
+            <id>artifactory</id>
+            <url>https://jfrog.elhub.cloud:443/artifactory/elhub-mvn/</url>
+            <snapshots>
+                <enabled>true</enabled>
+            </snapshots>
+        </repository>
     </repositories>
-
     <pluginRepositories>
         <pluginRepository>
             <id>JetBrains</id>
