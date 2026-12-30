@@ -1,5 +1,5 @@
 plugins {
-    id("no.elhub.devxp.kotlin-library") version "1.1.3"
+    id("no.elhub.devxp.kotlin-library") version "1.1.4"
 }
 
 group = "no.elhub.yourgroup"
